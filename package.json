@@ -1,0 +1,19 @@
+{
+  "name": "openrc",
+  "version": "1.0.0",
+  "description": "Self-hosted remote control for Claude Code over Tailscale",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "OPENRC_DEV_NOAUTH=1 OPENRC_PORT=4790 node --watch server/index.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.318",
+    "htm": "^3.1.1",
+    "preact": "^11.1.1",
+    "ws": "^8.22.1"
+  },
+  "private": true
+}

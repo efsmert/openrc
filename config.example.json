@@ -1,0 +1,18 @@
+{
+  "hostName": "MacBook",
+  "selfUrl": "https://your-mac.your-tailnet.ts.net",
+  "allowedLogins": [
+    "you@example.com"
+  ],
+  "hosts": [
+    {
+      "name": "MacBook",
+      "url": "https://your-mac.your-tailnet.ts.net"
+    },
+    {
+      "name": "Mac mini",
+      "url": "https://your-other-mac.your-tailnet.ts.net"
+    }
+  ],
+  "defaultPermissionMode": "default"
+}
