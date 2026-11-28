@@ -2,6 +2,10 @@
 
 A self-hosted remote control for Claude Code. It's a phone web app that shows the threads the Claude desktop app shows on each of your Macs. From it you can continue those threads, start new ones in any folder (including new folders), and answer permission prompts, all over Tailscale.
 
+<p align="center"><img src="docs/threads.png" width="300" alt="Thread list across Macs"> &nbsp; <img src="docs/thread.png" width="300" alt="A thread with an edit shown as a diff"></p>
+
+<p align="center"><sub>Screenshots use sample threads.</sub></p>
+
 ## How it works
 
 ```
